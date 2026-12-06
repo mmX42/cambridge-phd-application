@@ -19,6 +19,7 @@ The lab (https://plasticity-lab.com/) researches how the brain adapts to technol
     - the proposal is more of an academic exercise to demonstrate you are able to concieve of a phd project. it does need to come off as thoughtful and mature, you will need to ‘defend’ it in the interviews. but they already confirmed with me that tyou can apply for an engineering project.
     - of course there needs to be some human work in there, or it wouldnt make sense why you want to train with us.
     - either direction (EMG/biofeedback or SRL) will work. of course there needs to be some human work in there, or it wouldnt make sense why you want to train with us. plus the deparment panel will not be able to apprecaite the engineering challenges to the deepest extent.
+- I have an example research proposal by a friend, it is a good example, but does not mean we have to follow it's structure. You can find it here: `context\example-research-proposal.pdf`
 
 ### About the two existing pieces of work
 Both are read-only. Never edit, rename or delete anything in them.

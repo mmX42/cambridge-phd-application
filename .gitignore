@@ -1,0 +1,4 @@
+# Ignore Typst compilation artifacts
+*.pdf
+*.aux
+*.log
