@@ -1,0 +1,277 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%2345678901234567890123456789012345678901234567890123456789012345678901234567890
+%        1         2         3         4         5         6         7         8
+
+%\documentclass[letterpaper, 10 pt, conference]{ieeeconf}  % Comment this lineout
+                                                          % if you need a4paper
+\documentclass[a4paper, 10pt, conference]{ieeeconf}      % Use this line for a4
+                                                          % paper
+
+\IEEEoverridecommandlockouts                              % This command is only
+                                                          % needed if you want to
+                                                          % use the \thanks command
+\overrideIEEEmargins
+% See the \addtolength command later in the file to balance the column lengths
+% on the last page of the document
+
+% The following packages can be found on http:\\www.ctan.org
+\usepackage{mathptmx} % assumes new font selection scheme installed
+\usepackage{times}    % assumes new font selection scheme installed
+\usepackage{amsmath}  % assumes amsmath package installed
+\usepackage{amssymb}  % assumes amsmath package installed
+\usepackage{amstext}
+\usepackage{graphicx}
+\usepackage{multicol}
+\usepackage[bookmarks=true]{hyperref}
+\usepackage[usenames]{color}
+\usepackage{xspace}
+\usepackage{balance}
+\usepackage[lofdepth,lotdepth]{subfig}
+
+%=====================================
+% made changes
+\usepackage{siunitx}
+\sisetup{
+     group-separator = {},
+     input-decimal-markers={.}, 
+     output-decimal-marker = {,},
+     group-minimum-digits=4}
+%====================================
+
+\newcommand{\specialcell}[2][c]{%
+  \begin{tabular}[#1]{@{}c@{}}#2\end{tabular}}
+
+
+\makeatletter
+\let\NAT@parse\undefined
+\makeatother
+
+\usepackage[numbers]{natbib}
+
+%=====================================
+% made changes
+\usepackage{siunitx}
+\sisetup{
+     group-separator = {},
+     input-decimal-markers={.}, 
+     output-decimal-marker = {,},
+     group-minimum-digits=4}
+
+%\setlength{\belowcaptionskip}{-10pt}
+%====================================
+
+\title{\LARGE \bf
+Soft Robotic Grippers for Human Finger Augmentation
+}
+
+\author{Maximilian Perschen}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+\pagestyle{empty}
+
+\begin{abstract} 
+Supernumerary robotics limbs (SRLs) can expand human manipulation abilities. Inspired by work on supernumerary robotic fingers (SRFs), I present a prototype for fingertip mounted robotic grippers to augment human fingers with additional degrees of freedom (DoFs). The device consist of two variants of underactuated soft grippers and a tendon-driven actuator. It is validated in gripping a variety of objects and an explorative study regarding gripping task performance and perception of it. Results show that gripping different objects is possible and use seems intuitive.
+\end{abstract}
+%===============================================================================
+
+\section{Introduction}
+
+Artificial robotic limbs are typically thought of in the context of prostheses. However, research shows interesting applications beyond replacing lost limbs and their motor abilities. SRLs aim to augment human manipulation and locomotion skills through adding artificial actuated DoFs to the body\cite{SRLReviewPerspectives}. In effect, they can enhance capacity and dexterity \cite{SRLReviewZhang} as well as compensate for impaired motor abilities\cite{SRFForCompensation}. 
+
+While research on supernumerary legs, arms, hands and fingers is established and shows interesting findings \cite{SRLReviewPerspectives,SRLReviewZhang}, work on augmentation devices for fingers (FADs) focuses on sensing and feedback\cite{FAReviewDigitalDigits}. In this report, I propose a fingertip-mounted robotic gripper to allow for manipulation, in particular gripping and holding, of objects with one finger without constraining its DoFs. The proposed prototype consists of two simultaneously supported grippers,  a tendon-driven actuator, forearm-mounted housing with controller, upper arm-mounted power bank and foot pedals as input. Both offered continuum gripper variants are passively compliant.
+
+In the following, I first provide an overview of related work on SRFs, FADs and robotic gripper design principles. I then present the technical implementation of the gripper system in detail, including set design criteria and individual components. Subsequently, I validate the design by comparing two gripper variants and conducting an explorative study. My evaluation shows that both variants are suitable for gripping and holding small objects of different shape but one is more robust. The experimental results indicate that humans are able intuitively use the the proposed system. Concludingly, I summarize the findings and give an outlook on potential future technical improvements and research foci.
+
+%===============================================================================
+
+\section{Related Work}
+
+Substantial bodies of research exist on both SRLs\cite{SRLReviewPerspectives,SRLReviewZhang} and FADs\cite{FAReviewDigitalDigits}. But to the best of my knowledge, augmenting fingers with additional actuated DoFs for increased manipulation ability has not been explored. Given the broad categorization of SRLs by \citeauthor{SRLReviewPerspectives} in legs, arms, hands and fingers\cite{SRLReviewPerspectives}, SRFs come closest to the proposed fingertip gripper in terms of positioning, size and function. In absence of a direct comparison, analyzing work on SRFs and incorporating FAD design principles therefore seems to be an appropriate approach.
+
+\subsection{Supernumerary Robotic Fingers} \label{SRF}
+SRFs aim at augmenting human hand manipulation abilities through adding one or more robotic fingers to that hand. However, adding such a device to a hand might also interfere with its manipulation abilities. There are multiple approaches to counter this. While \citeauthor{SRFPiano1} pay little attention to this and mount a comparatively large contraption to the hand\cite{SRFPiano1}, the designs by \citeauthor{SRFBodilyOwnership,SRFBodySchemaWhiteSRF} still mount the whole SRF system including actuators to the the hand but significantly reduce its size\cite{SRFBodilyOwnership,SRFBodySchemaWhiteSRF}.  Another approach is moving the as much of the system away from the hand as possible. \citeauthor{SRFForCompensation} take this route by attaching the whole contraption (including the base of the finger) to the wrist\cite{SRFForCompensation}. Mixing the two approaches, \citeauthor{SRFThirdThumb, SRFMyoelectric} attach only the finger itself to the hand but move all other parts of the system to the wrist\cite{SRFThirdThumb,SRFMyoelectric}.
+
+In terms of finger and actuation designs, two general approaches can be observed, rigid with varying DoFs and soft. Systems with rigid links are either fully actuated through servo motors at the joints \cite{SRFSixthFinger, SRFBodySchemaWhiteSRF} or underactuated with tendons \cite{SRFThirdThumb,SRFMyoelectric}. Soft systems vary greatly in form and shape. \citeauthor{SRFForCompensation} implement a finger with seven soft joints and rigid connection pieces that is underactuated with just one tendon-driven actuator \cite{SRFForCompensation}. \citeauthor{SRFPneumatic1,SRFPneumatic2} propose pneumatic systems \cite{SRFPneumatic1,SRFPneumatic2}. A Fin Ray® Effect based gripper with just one servo motor moving the finger in one piece is designed by \citeauthor{SRFFinRay}\cite{SRFFinRay}.
+
+User control methods for SRFs vary in their extent of interference of the physical interaction with the environment \cite{SRLReviewPerspectives}. \citeauthor{SRFBodySchemaWhiteSRF} track the movement of the opposite hands thumb to control the SRF\cite{SRFBodySchemaWhiteSRF} which limits simultaneous use of the input hand. Tracking gestures of the hand the SRF is attached to via electromyography sensors \cite{SRFBodilyOwnership,SRFMyoelectric} does only use a bodypart that is already involved in the action, but thereby limits the hands use as SRF control is tied to specific gestures. Using the feet to control the SRF moves the control interface further away from the manipulation area at the cost of inability to walk. \citeauthor{SRFThirdThumb} implement pressure sensors under the big toes for control\cite{SRFThirdThumb}. \citeauthor{SRFPiano2} use foot yaw and pitch angles\cite{SRFPiano2}. \citeauthor{SRLReviewPerspectives} see coupling the control interface to muscle signals that are kinematically redundant as a promising direction \cite{SRLReviewPerspectives}. \citeauthor{SRFElbowControl} utilize this property of the human elbow in hand positioning to control their SRF\cite{SRFElbowControl}.
+
+Research shows that humans are able to quickly use SRFs fluently and intuitively \cite{SRFThirdThumb,SRFBodilyOwnership,SRFBodySchemaWhiteSRF,SRFPiano2}. \citeauthor{SRFThirdThumb} demonstrate that after a training period of five days users of their SRF showed significant improvement in a variety of tasks, had an increased perceived embodiment of the SRF and a shrunken hand representation in the brain assumably to incorporate the SRF\cite{SRFThirdThumb}. \citeauthor{SRFBodilyOwnership} show that participants having control over a SRF (as opposed to no control) gain a sense of agency and to a lesser extent ownership over that SRF, posing the question whether SRFs are more than tools\cite{SRFBodilyOwnership}. \citeauthor{SRFBodySchemaWhiteSRF, SRFImprovementBoltPicking} point towards improved performance in SRF grasping tasks of participants with somatosensory feedback \cite{SRFBodySchemaWhiteSRF, SRFImprovementBoltPicking}. \citeauthor{SRFPiano2} show that SRFs can be quickly included in such a complex and intuitive tasks as piano playing \cite{SRFPiano2}.
+
+\subsection{Finger Augmentation Devices}
+Research on FADs is focussed on sensing, outputting information/feedback to the user and control or output to an external device\cite{FAReviewDigitalDigits}. Examplatory uses are gesture recognition \cite{FADGestures} and feedback for remote controlling \cite{FADFeedbackOperation} or virtual reality applications \cite{FADvr}. While this work is less relevant for this project, its approaches regarding design of finger-worn technology are applicable.
+
+\citeauthor{FAReviewDigitalDigits} advises to use the natural anatomy of the finger, integrating in well practiced behaviour and creating a comfortable useable design\cite{FAReviewDigitalDigits}. \citeauthor{FADGestures} designs their gesture recognition device as a ring\cite{FADGestures}. \citeauthor{FADvr} propose a virtual reality feedback device that is worn on the back of the fingers and the fingernails\cite{FADvr}. \citeauthor{FADWritingTool} attach their device for writing partly on the fingernail, partly tied to the finger with a strap and attach it to a wrist-worn controller unit via a tube\cite{FADWritingTool}.
+
+Robotic finger exoskeletons (RFEs) actuate fingers' natural DoFs, mostly for rehabilitation purposes\cite{FADExoskeletonReview1}. While they do not add additional actuated DoFs, their design principles can serve as an inspiration for doing so nonetheless. \citeauthor{FADExoskeletonRigidLinks} mount their exoskeleton with straps to the back of the finger and use a rigid joint and link mechanism with a hand-mounted motor for actuation\cite{FADExoskeletonRigidLinks}. \citeauthor{FADExoskeletonSoftGlove} implement a glove with tendon-driven actuation via a wrist-mounted DC motor\cite{FADExoskeletonSoftGlove}.
+
+%===============================================================================
+
+\section{Technical Implementation}
+The presented gripper system is based on the presented work on SRFs and FADs and various intermediary evaluations. It was developed in an highly iterative process. Starting from exploring different design directions with cardboard, a total of five full versions of the chosen design concept and various intermediary variations were built. In this section I will first present set design criteria before explaining the developed concept. Subsequently the individual components are presented.
+
+\subsection{Design Criteria}
+Given  the lack of previous work on finger-mounted grippers, the design space for this project was very open initially. A set of criteria were set to allow for a more guided design process:\begin{itemize}
+    \item The gripper should not be able to injure its user.
+    \item The gripper should constrain the natural movement of the finger and hand as little as possible.
+    \item The whole system should be standalone and not require connection to an external computer for control.
+    \item The whole system should be portable and not be tied to a specific room or require a lengthy setup process.
+    \item Manufacturing should be possible with the available tools in the lab's workshop. While it is well equipped, specialized requirements should be kept to a minimum.
+    \item The design should utilize components and materials that are widely available at reasonable price points.
+\end{itemize}
+
+\subsection{Concept}
+Given the small scale, reducing interference with the finger's and hand's manipulation abilities has a particular importance. Approaches to this from SRFs vary in their applicability in this situation. Mounting the whole device to the finger would result in strong interference. But moving the the whole device including gripper to a close-by location also does not seem practical. The approach taken by \citeauthor{SRFThirdThumb, SRFMyoelectric} of moving the actuator base and controller to the wrist while leaving the manipulator at its operating location\cite{SRFThirdThumb, SRFMyoelectric} fits this project's use case well. For FADs a similar designs are also used\cite{FADWritingTool,FADExoskeletonSoftGlove}.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=.48\textwidth]{figures/placeholder.jpg}
+  \caption{\small Photo of the worn gripper system with numbers pointing towards the components}
+  \label{fig: wholeSystem}
+\end{figure}
+
+The proposed system as depicted in figure \ref{fig: wholeSystem} consists of a gripper which is attached to the back of the distal phalanx via a holding fixture which is mounted to the finger with a hook-and-loop strap. A larger base station is attached to the forearm with hook-and-loop straps and connected to the finger piece via a tube. The system was designed to operate up to two grippers simultaneously to allow for future experiments with two grippers and easier comparison of gripper types. A power bank is used as the voltage source and attached to the upper arm with a hook-and-look strap, making the whole system portable. Control is implemented via foot pedals which are connected to the base station via wires.
+
+\subsection{Actuator Design}
+The different actuator types of SRFs presented in section \ref{SRF} were evaluated for use in this project. Directly driving the gripper with motors at its mounting position conflicts with the criterion to keep movement interference as small as possible. Pneumatic actuation does not have this problem but requires a compressor, hindering portability of the system, and requires more specialized equipment. A tendon-driven actuator with motors mounted on the wrist as implemented by \citeauthor{SRFThirdThumb,SRFMyoelectric} \cite{SRFThirdThumb,SRFMyoelectric} avoids these problems.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=.48\textwidth]{figures/actuatorNumbers.png}
+  \caption{\small Actuator system consisting of 1) Servo motor, 2) 3D printed spool, 3) Rope wire tendon, 4) Polytetrafluoroethylene tube}
+  \label{fig: actuatorComponents}
+\end{figure}
+
+Figure \ref{fig: actuatorComponents} shows the developed Bowden cable, tendon-driven actuator which uses a general purpose servo motor\footnote{\href{https://www.carson-modelsport.com/carson_en/spare-parts-accessories/rc-accessories/remote-controlled-systems/cs-3-servo-3kgjr-500502015-en.html}{Carson Modelsport CS3, $torque = 50 N*cm$}} to rotate a spool. A wire rope is used as the tendon, attached to the spool and lead through a tube to the finger-mounted holding fixture where it actuates the gripper.
+
+While in initial iterations the tendon was directly attached to the servo arm, a spool was designed and 3D printed in multiple iterations to provide a more even and controlled release of the tendon. From it's inner radius $r_i = \SI{10}{mm}$ and the servo angle $\theta_{servo}$ over the position where the gripper is relaxed, the linear displacement of the tendon $x_l [mm]$ can be calculated as follows:
+
+\begin{equation}
+    x_l = \frac{\theta_{servo}}{360°}2*\pi*r_i
+\end{equation}
+\begin{equation}
+    x_l = \frac{\theta_{servo}}{360°}2*\pi*\SI{10}{mm}
+\end{equation}
+
+During development, the selection of the right material for the tubing has proven to be a balancing act between providing high axial compressive strength to reduce losses while ensuring flexure to not interfere with hand movements. Thin Polytetrafluoroethylene tubes\footnote{$\SI{1}{mm}$ inner diameter, $\SI{2}{mm}$ exterior diameter} were eventually chosen as they offer a good combination of these properties.
+
+\subsection{Gripper Design}
+Conceptually, mounting the gripper on the back of the distal phalanx means that it must bend around the fingertip to grip and hold objects. Locking objects between the gripper and the fingertip this way provides valuable somatosensory feedback. Rigid link systems complicate manufacturing at this small scale and would either require a second opposing tendon or an elastic element to release the grip. A soft system as that proposed by \citeauthor{SRFForCompensation} with soft material joints connecting rigid connection pieces\cite{SRFForCompensation} releases automatically when tension is removed due to the soft materials properties and offers passive compliance. However, at a small scale it would still complicate manufacturing due to the amount of individual pieces. \citeauthor{GrippersSoftTendon} show an underactuated, tendon-driven soft gripper cast from silicone rubber\cite{GrippersSoftTendon}. Producing the whole finger in one piece simplifies manufacturing and makes it a viable design for the finger-mounted gripper. Underactuation furthermore supports the criterion of little interference with hand movement as less tendons have to connect to the gripper. It also follows design guideline by \citeauthor{FADDesign}\cite{FADDesign} in extending the biological design of the human finger where the proximal and distal joints cannot move independently from each other.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=.48\textwidth]{figures/grippers.png}
+  \caption{\small The two gripper variants in relaxed and strained position (TPU left, Silicone right)}
+  \label{fig: gripper}
+\end{figure}
+
+The design of my proposed gripper as depicted in figure \ref{fig: gripper} is close to that of the soft finger by \cite{GrippersSoftTendon}\cite{GrippersSoftTendon}. It is fabricated in one piece, passively compliant and underactuated via a tendon but some adaptions have been made:
+\begin{itemize}
+    \item Based on evaluation of four geometries, the number of mechanical joints has been increased to five instead of three to allow for more nuanced compliant gripping of small objects.
+    \item The tendon is ran through the gripper only once and attached at the end instead of twice in a loop. This simplifies manufacturing and avoids running a second tube to the servo.
+    \item Two material variants of the gripper with different stiffness are proposed. One is cast from silicone rubber with a shore hardness of $30 A$\footnote{\href{https://www.smooth-on.com/products/dragon-skin-30/}{Smooth-On Dragon Skin™ 30}}. The other one is 3D printed in Thermoplastic Polyurethane (TPU) filament with a shore hardness of $95 A$. Based on evaluation of the design, material at the bending points is printed thinner for the later variant for better bending\footnote{$3 mm$ for the silicone variant, $1 mm$ for the TPU variant}.
+\end{itemize}
+
+During the development process, ensuring torsion resistance while offering easy flexure was important. During initial tests with cut-in silicone tubes as grippers great flexure was observed but strong torsional bending made gripping objects hard. Using two silicone tubes in parallel connected with brackets improved this but required two tendons. Switching to a solid piece with a flat back largely solved the issue.
+
+\subsection{Control}
+
+The criteria made it clear that a designated input device was needed. Research on SRFs suggests benefits when decoupling user input from the movements of the manipulation action the device takes part in. This excludes involvement of the hands in the input as one could imagine tasks where gripper and hands work cooperatively. Utilizing kinematically redundant muscle signals is surely promising but also poses a significant implementation challenge in itself. Meanwhile, control via foot movement offers a good compromise of implementation difficulty and not involving the upper half of the body.
+
+Following this approach, the proposed system uses a pair of regular computer gaming pedals\footnote{taken from an InterAct V3 racing wheel set, not sold anymore} as inputs. The pedals where modified to act as variable resistors in a voltage divider, allowing for simple processing via an analog signal. During development flat pressure sensors were also tested. However, given the lack of positional feedback they provide, they lead to largely binary use (grip/release) of the gripper.
+
+An ESP32 based development board\footnote{\href{https://joy-it.net/en/products/SBC-NodeMCU-ESP32}{Joy-it NodeMCU-ESP32}} is used to read the signals of the two pedals, linearly map them to servo motor angles based on the set servo minimum and maximum values and transmits those to the servo motors via pulse-width-modulation which then actuate the tendon drive.
+
+%===============================================================================
+
+\section{Validation}
+Various small intermediary evaluations took place to inspire next iterations throughout the development process. In this section the final prototype design is validated in a more structured way. To do so, an analysis of gripping behavior was conducted to identify potentials and limitations. It also allows for a comparison of the two gripper variants. Use of the full system was validated in an explorative study with participants conducting different gripping tasks.
+
+\subsection{Gripping Behavior Analysis}
+To better understand gripping behaviour and compare the two gripper variants a variety of objects was attempted to grip and hold.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=.48\textwidth]{figures/grips.png}
+  \caption{\small A selection of objects gripped with the two gripper variants. TPU on left, Silicone on right.}
+  \label{fig: grips}
+\end{figure}
+
+Figure \ref{fig: grips} shows that it is possible to grip a wide range of objects with varying shape, weight, texture and size. Cylindrical objects as the marker suit the gripper design the best. The differences between the two variants also become more eminent. The TPU variant's higher stiffness results in an increased gripping force, meaning it can even hold a comparatively heavy bottle of hot sauce. However, it also offers less compliance taking on more of a pinching grip as visible with the coin and table tennis ball. This leads to problems with the allen key which can only be held in place with the tip of the gripper. The softer silicone variant demonstrates a higher level of compliance on all objects. But it is also more susceptible for torsional displacement as seen with the plastic bag and offers weaker gripping strength.
+
+An ideal gripper would combine the advantageous properties of both variants. It is surely of interest to test further variants with a shore hardness in between the two as well as different geometries. Given that the TPU variant was able to hold all objects and offers more gripping strength, it was used for the subsequent explorative study.
+
+\subsection{Explorative Study}
+To understand if and how the developed system can be used by humans, an explorative study was conducted. It aimed to collect first data on users' performance increase when using the gripper for a short period of time. Furthermore the users' perception of the device was collected to deduce implications on future research.
+
+Four participants (ages 25 to 30, all right-handed) were asked to execute three gripping tasks, each in a set of ten. This process was then repeated in a second round. Time per successful task execution as well as failed attempts were recorded as success measures. The tasks focused on increasing inclusion of the robotic gripper in the manipulation with the biological hand:
+
+\begin{itemize}
+    \item \textit{Pick and place (PnP):} Ten chess prawn figures had to be subsequently moved with the gripper subsequently to a designated position. Attempts where the figure was pushed out of its circular starting position, dropped or placed not fully within the circular target position were counted as failures. This task emulates a situation where the gripper is used alone without the rest of the hand.
+    \item \textit{Dice stacking (DS):} The order of three stacked dice had to be inverted by first removing and holding the top dice with the gripper. Then the middle and bottom ones had to be taken with the rest of the hand. Participants then had to place the top dice within the target square and eventually stack the other two dice in inverted order on it. Attempts where dice were dropped or the final stack was not placed within the target square were counted as failures. This task emulates a situation where the gripper is used to free up manipulation capacity of the rest of the hand by holding an object.
+    \item \textit{Grabbing from envelope (GE):} An USB key was placed in an envelope and covered with three dice. The open envelope was then placed at an angle in front of the participants. They had to use the gripper to lift the envelope at one of the closed sides. The rest of the hand could be used to rest the envelope's weight on but the gripper had to hold it in place. Then the USB key had to be removed from the envelope with the thumb after which the envelope had to be placed in its starting position again and the USB key in a square target. Attempts where the envelope was not held by the gripper anymore or dice were removed from it were counted as failures. This task emulates a situation where the gripper is used in cooperation with the rest of the hand.
+\end{itemize}
+
+After the tasks, each participant was asked to state their level of agreement to a set of eight statements. Following the approach by \citeauthor{SRFBodilyOwnership}, they were related to perceived sense of agency and ownership over the gripper\cite{SRFBodilyOwnership}. Furthermore perceived helpfulness of the gripper in the tasks and perceived performance increase were included. Eventually, open questions were asked on the personal experience with the gripper, impairments in use of it, potential improvements and applications.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=.48\textwidth]{figures/experimentAvTime.png}
+  \caption{\small Average time needed per participant, task and round.}
+  \label{fig: experimentAvTime}
+\end{figure}
+
+Figure \ref{fig: experimentAvTime} shows each participant's average time needed per task and round. With the exception of one participant in the PnP task, participants showed increased performance in all tasks between rounds.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=.48\textwidth]{figures/experimentAvFails.png}
+  \caption{\small Average number of failed attempts per participant, task and round.}
+  \label{fig: experimentAvFails}
+\end{figure}
+
+As depicted in figure \ref{fig: experimentAvFails}, performance in terms of average failed attempts shows less conclusive results. While on average participants improved from round to round, strong variation can be observed between participants and tasks. During the experiment it was observed that as participants gained more familiarity with the tasks and gripper, they seemed to increasingly optimize for speed. In combination with the fact that all participants expressed a high perception of improved performance, this might indicate that they were indeed less concerned about failed attempts as a performance measure.
+
+A sense of agency over the gripper was expressed by all participants. They agreed on a good, immediate and precise control. A strong sense of bodily ownership over the gripper was only reported by one participant. This could indicate that the gripper is perceived more as a tool which generally do not offer a sense of ownership \cite{SRFBodilyOwnership}. Participants mostly agreed that the gripper was only somewhat helpful in the tasks and that they would have performed better in them with their biological hand and fingers. To evaluate whether the gripper can take a helpful role, further research and design optimization are necessary.
+
+When reporting on their experience with the gripper and experiment, participants shared a positive sentiment. A surprisingly intuitive use was reported. Two participants mentioned the way the gripper is mounted as an area for improvement. They agreed that a stronger mount would help in use. One participant found the tubing impairing. This was also the participant with the shortest forearm, leading to the conclusion that the tubing was too long for them. More gripping area and additional DoFs were mentioned as potential improvements by one participant. In terms of application for the system, handicrafts like knitting or a replacement for helping hands in soldering were brought up. All participants mentioned that the EG task was hard to execute while they enjoyed the PnP and DS tasks.
+
+While this was by no means an extensive study, it can be inferred that the designed system can be used for its intended purpose. However, the degree of its practical applicability and performance after more training remains subject to future research.
+
+%===============================================================================
+
+\section{Conclusion}
+In this report, I presented a new device that attaches a robotic gripper to the fingertip for augmentation through additional DoFs. To the best of my knowledge, previous FADs have been focusing on sensing and feedback. Therefore inspiration from SRFs and soft robotic fingers was taken for the design.
+
+Core principles have been transferred into a system that uses forearm-mounted servo motors to actuate the grippers via tendons. The grippers are controlled via foot pedals. Two variants of an underactuated soft gripper were presented and evaluated. The gripper is able to hold a variety of objects and an explorative study showed that its use seems to be intuitive enough for users to quickly show improvements in terms of task execution performance.
+
+Potential technical improvements could be done in the following areas:
+\begin{itemize}
+    \item \textit{Miniaturisation:} Use of the device could benefit from size reduction in all areas.
+    \item \textit{Gripper design:} Further development on the grippers with variations of material composition, geometry or mounting principle seems promising.
+    \item \textit{Control:} Input principles beyond foot pedals could be explored, in particular using kinematically reduntant muscle signals. On the software side, the simple linearly proportional control principle leaves a lot of room for expansion.
+    \item \textit{Actuator:} A two directional expansion of the tendon-drive actuator could open new manipulation opportunities.
+    \item \textit{Other augmentations:} The developed system could be used as a platform to develop different gripper principles or other finger augmentations.
+\end{itemize}
+
+Beyond technical improvements, subsequent research could be concerned with the following topics:
+\begin{itemize}
+    \item \textit{Quantification:} Future design decisions could benefit from more quantitative analysis, e.g. gripping force, torsion.
+    \item \textit{Task performance:} Task performance with longer training and different tasks mimicking more real world scenarios could be of interest.
+    \item \textit{Control:} Different control mechanisms and algorithms could be researched to better understand human interaction with SRLs.
+    \item \textit{Gripper variants:} The developed system could serve as a platform to research other gripper variants, as well as two gripper use.
+    \item \textit{Embodiment:} Analogously to work on SRLs and SRFs, research on embodiment of the grippers could help answering whether they are more than an ordinary tool. 
+\end{itemize}
+
+Overall, this work has serves as a first proof of concept and hints at future areas of work for technical development and research. Augmenting human fingers with additional actuated DoFs is possible and might see interesting applications in the future.
+
+%===============================================================================
+\bibliographystyle{IEEEtranN}
+\footnotesize
+\bibliography{project_scientific_report}
+
+%===============================================================================
+
+\end{document}
