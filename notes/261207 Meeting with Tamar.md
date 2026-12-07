@@ -1,3 +1,35 @@
+# Meeting with Tamar, 7 Dec 2026
+
+## Summary
+
+**Decision: go with the finger-augmentation project.** Tamar thinks it is the safer project, and more fun to prepare. It keeps the proposal in design, co-design and functional testing. There it makes no claims about cognitive neuroscience, so the panel has to "play on your court". With the biofeedback project, they would pull the discussion into theories of motor and sensory learning.
+
+**Feedback on the biofeedback direction**
+- **Don't call it open source.** The lab has a commercial interest, and the CBU knows about it.
+- **The encoding-scheme comparison lacks theory.** She asked what the neuroscience behind it is: what challenges the somatosensory system faces in transmitting feedback, what haptic feedback offers motor control, and what is known about users' difficulties. Empirical gaps in the literature are not enough.
+- **Correction to the pelvic floor premise.** The pelvic floor *does* give sensory input (muscle spindles). Compared with an arm, the proprioceptive difference concerns Golgi tendon organs, and it is unclear how much that matters. The main difference is the lack of other feedback, especially multisensory feedback such as vision.
+- **Her real concern** is not missing knowledge (motor control is not my training) but not seeming aware of those gaps. In front of cognitive neuroscientists, that would come across as naive.
+- **The panel won't appreciate the amplifier.** None of them works with EMG. A device that grips on your finger is easy to appreciate; an edge-processing device is not.
+
+**Her structure for the finger-augmentation project.** I was overcomplicating it: one technology, three work packages, one per year.
+1. **Build, with co-design.**
+   - The gripper is the starting point, but stay open to alternatives such as suction, rotation or side mounting.
+   - Keep WP1 *deliberately underspecified* as a co-design principle, shaped by focus groups and focused pilot studies with people to decide between design alternatives.
+   - Phrase it as "this is my starting point and where I see the benefits, but it stays open through co-design and the state of the art in academia and industry". Not "wouldn't it be cool to do augmentation", which sounds vague and lazy.
+2. **Validate with healthy participants:** functionality and the costs of using the device. My list (performance, learning, cost to the finger's natural function, cognitive load, agency, embodiment) went down fine.
+3. **Test with a target group:** standard tests plus more ecological, experiential and qualitative measures of what integrating the device feels like. Then revise the design.
+
+**Other points**
+- **Target group: my choice.** Think about who would benefit most from more finger dexterity. She mentioned people with arthritis (moving is painful, so they'd rather move less) and said she has always wanted to work with that group. Non-patients such as watchmakers are also fine; I mentioned soldering.
+- **Control: leave it open.** Start with pressure sensors because they worked in the group, and aim for automated control. Or combine them: toes for fine manipulation, sensors for grasping on the go. Pedals suit a workshop but not daily life, and older people with arthritis wouldn't want them, which is why co-design matters.
+- **Be honest that co-design is new to me** and that the lab will support it. Ariel is now doing co-design seriously, and the lab is still learning the method.
+- **Show a picture of the gripper I built** to show I am not starting from scratch. In the interview, the thesis can be presented as a past project.
+- **Don't invest too much before shortlisting.** She will push but can't promise an interview. A lot depends on the other assessor's mark.
+- **If invited, talk to:** Danny (presumably Dani Clode), Ariel, Olivier (working on a thumb for patients) and Payton (automated thumb); names as transcribed.
+- Her closing remark: normally she would say "work on your strength", but here the finger-augmentation project is the safer choice.
+
+## Transcript
+
 You're taking notes as a guest. Sign in before the meeting ends, or your transcript and summary won't be saved.
 
 Max Perschen10:03:03

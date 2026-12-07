@@ -11,26 +11,32 @@ The lab (https://plasticity-lab.com/) researches how the brain adapts to technol
 - The department says the following: Please submit a research proposal with your application — limited (inclusive of references) to 2 pages for PhD applicants. While there is no one way to write a proposal, we would generally expect to see some relevant background context alongside the central scientific questions or objectives you wish to address in your proposed project. Beyond those, you could consider including details of your proposed methodology, participants, datasets, planned experiments or analyses, or expected novel contributions, amongst other things.
 - The department sets no format requirements (font, margins, spacing, page size) beyond the 2-page limit.
 - Given my background in engineering, it makes sense for me to leverage that. At the same time, I should show that it is still relevant to a neuroscience department.
-- Given the deadline, it makes sense to build on a project I did before and recycle the work done there. Two options for this:
-    - My master's thesis on EMG acquisition and biofeedback. The system is not tied to the pelvic floor and has applications beyond it. Linking the proposal to the lab's pelvic floor project, which the thesis is embedded in, is an optional but viable direction.
-    - A robotics project I did during my Master's on finger augmentation/supernummerary robotic limbs
+- Given the deadline, the proposal builds on a project I did before and recycles the work done there. The project is decided (see "Decision" below).
 - Pitching work I have already done is explicitly allowed by the professor. Work from the thesis or the SRL project may be recycled in the proposal as if it had not been done yet. Do not flag this as a problem.
-- Input by the professor I am applying with:
+- Input by the professor I am applying with, given before the decision (her choice between the two directions is superseded by the decision below):
     - the proposal is more of an academic exercise to demonstrate you are able to concieve of a phd project. it does need to come off as thoughtful and mature, you will need to ‘defend’ it in the interviews. but they already confirmed with me that tyou can apply for an engineering project.
     - of course there needs to be some human work in there, or it wouldnt make sense why you want to train with us.
     - either direction (EMG/biofeedback or SRL) will work. of course there needs to be some human work in there, or it wouldnt make sense why you want to train with us. plus the deparment panel will not be able to apprecaite the engineering challenges to the deepest extent.
 - I have an example research proposal by a friend, it is a good example, but does not mean we have to follow it's structure. You can find it here: `context\example-research-proposal.pdf`
 
+### Decision (meeting with the professor, 7 Dec 2026)
+Summary and transcript: `notes/261207 Meeting with Tamar.md`. `notes/long-list.md` and `notes/short-list.md` document the earlier exploration and are superseded.
+- The proposal builds on the SRL project: augmenting individual fingers for manipulation. The EMG/biofeedback direction is dropped.
+- One technology, three work packages, one per year:
+  1. Build with co-design. The fingertip gripper is the starting point; alternatives (e.g. suction, rotation, side mounting) stay open. WP1 is deliberately underspecified and shaped by focus groups and pilot studies.
+  2. Validate with healthy participants: functionality and costs of use (performance, learning, cost to the finger's natural function, cognitive load, agency, embodiment).
+  3. Test with a target group, including ecological, experiential and qualitative measures, then revise the design.
+- Target group: still open.
+- Control: left open. Start with pressure sensors as used in the lab, aim towards automated control; co-design decides.
+- Framing: stay in design, co-design and functional testing. Make no claims about cognitive neuroscience or theories of learning. Use measures such as cognitive load, agency and embodiment as established measures, not as hypotheses about the brain.
+- Do not frame the work as open source (the lab has commercial interests).
+- State honestly that co-design is new to me and will be supported by the lab.
+- Include a figure of the existing gripper.
+
 ### About the two existing pieces of work
 Both are read-only. Never edit, rename or delete anything in them.
 
-- **Master's thesis** (repository: `C:\Users\mpers\Documents\uni\ma-thesis\writing\masters-thesis`, all paths in the bullets below this one refer to that repository)
-    - The whole thesis is relevant to the proposal. Read the abstract (`thesis/frontmatter/abstract.typ`) and all chapters from the Typst sources in `thesis/chapters/` (plain text, cheaper to read and search than the PDF). Use `thesis/thesis.pdf` only to look at figures.
-    - The thesis is embedded in the lab's pelvic floor project. `context/about-the-overarching-project.md` describes that project's scientific reasoning and history.
-    - The sources use glossary references (e.g. `@semg`, defined in `thesis/frontmatter/glossary.typ`) and unit functions (e.g. `#qty(2000, "Hz")`).
-    - Literature summaries: `notes/Literature/` (subfolders `emg`, `feedback`, `hardware`, `methods`, `pelvicFloor`), one file per source, named by citation key.
-    - Bibliography: `thesis/bibliography/*.bib` (one file per topic), for citation keys and metadata.
-    - The thesis repository has its own `AGENTS.md`. Use it only to find your way around; its rules do not apply here.
+- **Master's thesis** (`C:\Users\mpers\Documents\uni\ma-thesis\writing\masters-thesis`): no longer a basis for the proposal. Relevant only as evidence of my skills (wearable hardware, a human study with ethics approval, statistical analysis) and as a past project I may present in the interview. Do not read it unless asked; `notes/material-summary.md` summarises it.
 - **Supernumerary robotic limb project** (`context/srl-project/`)
     - The report is `project_scientific_report.tex`, its figures are in `figures/` and its references in `project_scientific_report.bib`.
     - `ieeeconf.cls`, `IEEEtranN.bst` and `template.tex` are LaTeX template files. Ignore them.
@@ -49,6 +55,7 @@ Both are read-only. Never edit, rename or delete anything in them.
 - **Page limit:** The proposal is limited to 2 pages including references. Check the page count after each larger change to the text (compile with the Typst CLI if it is installed, otherwise ask me).
 - **Page setup:** A4, 11 pt body text, 2 cm margins (my choice; the department prescribes none). Do not shrink font size, margins or spacing to gain space. Cut text instead.
 - **Version control:** Never commit. I do version control myself.
+- **Spelling:** Use British English throughout.
 
 ## Tools
 - I want to use Typst to write the actual report as I am most familiar with it
