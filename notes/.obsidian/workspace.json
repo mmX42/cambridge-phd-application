@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "d2eb13b070cc47e3",
+    "type": "split",
+    "children": [
+      {
+        "id": "ea17c5280bf2e7ae",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "270d71a6dde1fb7f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "short-list.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "short-list"
+            }
+          },
+          {
+            "id": "1da5abf7ef80316f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "261207 Meeting with Tamar.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "261207 Meeting with Tamar"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d5d2e32a92ad1010",
+    "type": "split",
+    "children": [
+      {
+        "id": "e2b2db4f70d1638b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "08a1694477406303",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "83db02dd42b6ea9b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "38ca811654f755ed",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "bcdadb793dd88a6d",
+    "type": "split",
+    "children": [
+      {
+        "id": "d63dbebee0ec850e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "60fa9a398494aeb4",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "short-list.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "a25107f1886c79a0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "short-list.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "5a43d6654c670439",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "39325816b444632a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "811274a103c6479a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "short-list.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "1da5abf7ef80316f",
+  "lastOpenFiles": [
+    "short-list.md",
+    "long-list.md",
+    "261207 Meeting with Tamar.md",
+    "short-list.md.tmp.7100.408ecb984c94",
+    "short-list.md.tmp.7100.b85bbd6ba8e0",
+    "short-list.md.tmp.7100.6aeebde35dcc",
+    "material-summary.md",
+    "long-list.md.tmp.3420.8ac6506f39c3",
+    "long-list.md.tmp.3420.10e95f88d752",
+    "long-list.md.tmp.3408.1b65b6557c3c",
+    "long-list.md.tmp.3408.69fd7d44c9b3"
+  ]
+}

@@ -24,7 +24,7 @@ The lab (https://plasticity-lab.com/) researches how the brain adapts to technol
 ### About the two existing pieces of work
 Both are read-only. Never edit, rename or delete anything in them.
 
-- **Master's thesis** (repository: `C:\Users\mpers\Documents\uni\ma-thesis\writing\masters-thesis`)
+- **Master's thesis** (repository: `C:\Users\mpers\Documents\uni\ma-thesis\writing\masters-thesis`, all paths in the bullets below this one refer to that repository)
     - The whole thesis is relevant to the proposal. Read the abstract (`thesis/frontmatter/abstract.typ`) and all chapters from the Typst sources in `thesis/chapters/` (plain text, cheaper to read and search than the PDF). Use `thesis/thesis.pdf` only to look at figures.
     - The thesis is embedded in the lab's pelvic floor project. `context/about-the-overarching-project.md` describes that project's scientific reasoning and history.
     - The sources use glossary references (e.g. `@semg`, defined in `thesis/frontmatter/glossary.typ`) and unit functions (e.g. `#qty(2000, "Hz")`).
