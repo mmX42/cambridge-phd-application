@@ -9,6 +9,18 @@ The lab (https://plasticity-lab.com/) researches how the brain adapts to technol
 
 ### About the research proposal
 - The department says the following: Please submit a research proposal with your application — limited (inclusive of references) to 2 pages for PhD applicants. While there is no one way to write a proposal, we would generally expect to see some relevant background context alongside the central scientific questions or objectives you wish to address in your proposed project. Beyond those, you could consider including details of your proposed methodology, participants, datasets, planned experiments or analyses, or expected novel contributions, amongst other things.
+- The university also gives this advice:
+    - You should aim to write a clear proposal that showcases your research project. 
+    - Use your proposal to persuade your department that your project is valuable, achievable and fits with a supervisor or research group. 
+    - Typically, your proposal should clearly outline: 
+        - your project, research questions and aims 
+        - how your project fits into the field 
+        - why the proposed research is important
+        - your background in the discipline
+        - your plan and methodology for conducting your research 
+        - the scope of the project and timescales 
+    - Depending on your area of research, you might want to address any ethical issues or risk factors. 
+    - Your research proposal should be structured so that it flows logically. You can refer to evidence that supports your proposal.
 - The department sets no format requirements (font, margins, spacing, page size) beyond the 2-page limit.
 - Given my background in engineering, it makes sense for me to leverage that. At the same time, I should show that it is still relevant to a neuroscience department.
 - Given the deadline, the proposal builds on a project I did before and recycles the work done there. The project is decided (see "Decision" below).
@@ -66,10 +78,11 @@ Both are read-only. Never edit, rename or delete anything in them.
 cambridge-phd-application/
 ├── AGENTS.md            # instructions for AI agents (this file)
 ├── CLAUDE.md            # imports AGENTS.md
-├── context/             # material on the application and my previous work
+├── context/             # material on the application and my previous work, also contains my cv
 │   └── srl-project/     # LaTeX report of the supernumerary robotic limb project (read-only)
 ├── notes/               # Obsidian vault
 │   ├── ideas/           # one note per proposal direction
 │   └── literature/      # literature summaries, named by citation key
+│   └── application/     # parts of the application form that need to be filled in outside the proposal, never edit these unless the user asks you to explicitly
 └── proposal/            # the proposal in Typst, plus references.bib (Zotero export)
 ```

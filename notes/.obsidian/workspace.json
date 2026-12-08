@@ -36,6 +36,48 @@
             }
           },
           {
+            "id": "a9139789c9c8ca61",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "application/Research.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Research"
+            }
+          },
+          {
+            "id": "ffe1d727a416b418",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "application/Other Information.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Other Information"
+            }
+          },
+          {
+            "id": "e9f66257a015e650",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "application/Other Information.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Other Information"
+            }
+          },
+          {
             "id": "f6c018816b76ae65",
             "type": "leaf",
             "state": {
@@ -50,7 +92,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -217,12 +259,16 @@
       "bases:Create new base": false
     }
   },
-  "active": "2969e6712e7cbcb1",
+  "active": "e9f66257a015e650",
   "lastOpenFiles": [
+    "application/Research.md",
+    "application/Other Information.md",
+    "application/Widening Participation Questionnaire.md",
+    "ideas/srl-outline.md",
+    "application",
     "literature/Radziun2026.md",
     "literature/Lemon2019.md",
     "literature/Lemon2019.md.tmp.18060.0fe09d26a4d6",
-    "ideas/srl-outline.md",
     "target-groups-v3.md",
     "ideas/srl-outline-old.md",
     "261207 Meeting with Tamar.md",
@@ -236,7 +282,6 @@
     "target-groups-v2.md",
     "target-groups-v3.md.tmp.16496.66055a3d5346",
     "target-groups-v3.md.tmp.16496.b2d0b936af19",
-    "target-groups-v3.md.tmp.16496.460c11c6c8a7",
     "short-list.md",
     "Ort2016.md",
     "long-list.md",
