@@ -18,7 +18,92 @@ v1 read only abstracts, except for the BSSH guideline and Lemon 2019. "Not found
 
 ---
 
+## Discussion 8 Dec: decisions (supersede the sections below where they differ)
+
+### Criterion for the WP3 group
+- The group should benefit **in daily life**, as with assistive technology, not in productivity at work. "Clinical" is not the criterion; a named need is.
+- This rules out precision workers (watchmakers, soldering) as the WP3 group. They stay as **WP2 tasks**.
+- The criterion also keeps WP3 distinct from WP2: a group using the device in daily life vs healthy participants doing benchmark tasks.
+
+### Decision: thumb-base OA, staged by work package
+- **WP1 focus groups: hand OA in general.** A broader set of perspectives helps co-design; people with nodal OA can say why the device would not suit them.
+- **WP3: thumb-base OA.** Name it in the proposal as the starting hypothesis (this settles the open point "named or left to co-design").
+- **Why thumb base:**
+  - a clear mechanism in one sentence: pinching loads the CMC heavily ([[Cooney1977]]), and the device takes the pinch over from another digit;
+  - more precise than "hand OA": clear inclusion criteria, a clear outcome (pain and function during pinch tasks), a clear comparison with standard care (splints, [[Adams2021]]);
+  - easy interview answers: "why the thumb?" (mechanism); "why not nodal OA?" (load through the DIP; a device beside the finger is probably better there).
+- **Costs:** a smaller pool, since joint groups co-occur ([[Dahaghin2005]]); screening for thumb-base OA without X-rays is uncertain (ask Tamar; source needed).
+
+### WP1 decision rule on the host finger (the lever problem)
+- Not left to the focus groups. Pre-specified rule:
+  > Starting hypothesis: thumb-base OA. A WP1 pilot tests whether using the device causes pain at the host finger in people with OA in both thumb and finger. If it does, WP3 is restricted to people with a pain-free host finger. If it doesn't, WP3 includes thumb-base OA regardless of finger involvement.
+- **Measured, not asked:** pain ratings at the host finger during standard tasks, with the device vs a natural pinch. The comparison tests the force-loop argument (clamping force closes within the distal phalanx and crosses no joint), so the pilot tests the device's core rationale, not only a screening step.
+- **Criterion: pain-free host finger, not radiographically spared.** Radiographic OA is often painless; what matters is pain in use. Easier to screen and probably a larger pool than radiographic figures suggest.
+- The pilot needs participants with OA in year 1, which favours community recruitment (below).
+- The host finger (index or middle) can be chosen per participant, which widens the pool.
+
+### Recruitment and screening
+- Community or CBU panel recruitment rather than NHS clinics, probably under university ethics (**confirm with Tamar**).
+- Screening with an established classification keeps the group precise without a clinic: the ACR clinical criteria for hand OA (Altman et al. 1990; from memory, **check before citing**). They do not single out the thumb base, so thumb-base screening still needs a method (see costs above).
+
+### Prevalence of thumb-base OA alone (searched 8 Dec)
+No reliable single figure; it depends on the definition (radiographic or symptomatic; which other joints count) and the population.
+- 143 post-menopausal women: 25% isolated radiographic CMC OA (1994; PubMed 8077824). Old, small, women only.
+- A review puts isolated radiographic CMC OA at up to about 20% in older women (seen in search results only).
+- Symptomatic community sample: erosive thumb-base lesions mostly occurred without interphalangeal erosions (PMC4071416).
+- CAS-HA (UK community cohort, ≥ 50 y): crude prevalence reportedly thumb-base OA 22.4%, nodal IPJ OA 15.5%, generalised 10.4%, non-nodal IPJ 4.9% (PMC3819994). **Not read** (bot check on PMC). Authors, denominator, and whether "thumb-base OA" excludes finger involvement are unconfirmed; probably Marshall et al., Keele. Open it in a browser.
+- For the proposal, no figure for isolated thumb-base OA is needed: "common, and isolated involvement is frequent" plus the WP1 decision rule is enough.
+
+### Thumb base and pain (from another session; checked 8 Dec as far as possible)
+- **Bijsterbosch J et al. (2010).** Thumb base involvement in symptomatic hand osteoarthritis is associated with more pain and functional disability. *Ann Rheum Dis* 69(3), 585–587. DOI 10.1136/ard.2009.104562. **Abstract checked** via Europe PMC; full text not read. Errata: *Ann Rheum Dis* 2011;70(11):2060 and 2012;71(6):1106.
+  - n = 308 with symptomatic hand OA: thumb-base (CMCJ) symptoms only n = 20, IPJ only n = 138, both n = 150.
+  - Mean (SD) AUSCAN: 23.1 (11.7) thumb base only, 18.3 (11.9) IPJ only, 26.4 (12.5) both. Adjusted difference thumb base only vs IPJ only: 7.4 (95% CI 1.8–13.0). With vs without CMCJ symptoms: 5.8 (3.1–8.6).
+  - Conclusion: thumb-base OA contributes more to pain and disability than IPJ OA. Usable in the background. AUSCAN combines pain, stiffness and function, so it does not separate pain from disability.
+  - **Relevant for the pool size:** only 20 of 308 had thumb-base symptoms alone. A pain-free host finger is a weaker condition than "no IPJ symptoms", but the restriction in the WP1 decision rule could shrink the pool considerably.
+- **Dahaghin 2005, per-joint odds ratios: not checked.** The other session reports Table 3: radiographic thumb-base OA has the strongest association with hand pain (univariate OR 2.0, 1.6–2.4; multivariable 1.7, 1.4–2.2; DIP multivariable 1.1, n.s.). Table 4: MCP, not the thumb base, has the strongest association with disability on the HAQ (multivariable OR 1.8, 1.2–2.9; thumb base 1.2, 0.8–1.7). The full text could not be fetched; the abstract only gives whole-hand ORs (pain 1.9, 1.5–2.4; disability 1.5, 1.1–2.1) and says the association is "modest to weak", varying with site. Check Table 3 and 4 yourself (free PDF at ard.bmj.com) before citing per-joint figures.
+- **"Most disabling" stays out.** Combined thumb and finger OA is worse than thumb-base OA alone (Bijsterbosch 2010, confirmed; [[Marshall2009]]). Erosive OA is reported as more disabling still (Marshall et al. 2013, CAS-HA; Kloppenburg & Kwok 2011; both not checked).
+- Wording for the proposal: "thumb-base involvement brings more pain and disability than finger-joint involvement alone", citing Bijsterbosch 2010.
+
+### Fallback group: older adults with fine-dexterity decline (C5, from another session)
+- Legitimate by the daily-life criterion, and easier ethics (CBU panel, Cam-CAN). Not the main group.
+- If used, define it precisely: age ≥ 65; self-reported difficulty on a standard hand questionnaire (e.g. MHQ); a pegboard baseline (e.g. Nine-Hole Peg Test); exclusion of neurological disorders; **pain as an outcome**, because many participants will have hand OA anyway ([[Dahaghin2005]]).
+- Weaknesses: diffuse need (difficulty has many causes); functional ceiling (many will be faster with bare fingers); reduced tactile sensitivity weakens the "feel the object at your own fingertip" argument (raise it as a measure).
+- **Avoid** the WP3 question it suggested (how sensorimotor ageing affects usability and cognitive load vs young adults): it pulls the panel into ageing and motor-control theory.
+- Corrections to that session's text: Radder's n = 65 study is in *Assistive Technology* (online 2018, issue 2020; [[Radder2020]]), not *Disability and Rehabilitation: AT*; "sometimes slowed" goes beyond the abstract. `FADExoskeletonRigidLinks` exists in the SRL bib, but "senior citizens" is only an IEEE index keyword, and it is an exoskeleton.
+
+### Device scope (lever problem and supernumerary fingers)
+- The fingertip gripper stays plan A. Mounting site, host finger and control stay open for co-design.
+- A supernumerary finger is a **comparison, not a design option**: if WP1 could end in one, the project loses its novelty. Light version: present it as state of the art in the focus groups. Strong version: a comparison condition in WP2 (adds scope).
+- Focus groups settle preferences, tasks, acceptability, donning and control; measurement settles load and pain.
+- The lever concern is bounded: the target tasks involve small, light objects ([[Zhang2002]]), and the clamping force crosses no joint. Both are still to be measured.
+
+### New argument (source to check)
+- Older adults reportedly compensate for reduced touch by gripping with excessive force safety margins (Diermayr, McIsaac & Gordon 2011, *Gerontology*, per another session; **unverified**, including its claim about faster fatigue). A gripper that sets its own clamping force would take that over. Works for hand OA and C5 alike.
+
+### Framing
+- Claim function and experience in activities participants choose (COPM), not QoL improvements: standard QoL instruments are unlikely to move over a few weeks with a prototype.
+- One outlook sentence at the end of the proposal (expected contributions), modest, two groups at most. Draft:
+  > Beyond hand OA, the same principle could serve others who can move their fingers but find holding small objects difficult, such as older adults with reduced dexterity, or anyone who needs a "third hand" in precision work.
+
+### Overlap with the lab's current work
+- Not relevant for the proposal (8 Dec): the proposal only needs to get into the PhD. The Olivier and Ariel points below are kept for the interview only.
+
+### Sources to check before adding to Zotero (from this discussion)
+- Bijsterbosch J et al. (2010), *Ann Rheum Dis* 69(3), 585–587 (abstract checked; ready to add).
+- Dahaghin 2005, Tables 3 and 4 (per-joint ORs, see above).
+- Altman R et al. (1990), ACR criteria for hand OA.
+- Diermayr G, McIsaac TL, Gordon AM (2011), finger force coordination in the elderly, *Gerontology*.
+- Ranganathan VK et al. (2001), effects of ageing on hand function, *J Am Geriatr Soc* (the "~26% lower pinch force" figure is unverified).
+- Carmeli E, Patish H, Coleman R (2003), "The aging hand", *J Gerontol A*.
+- The CAS-HA subsets paper (PMC3819994).
+- Clode 2024 figures (n = 596, ages 3–96): match memory, check.
+- Whether the MHQ is a suitable screening tool.
+
+---
+
 ## Recommendation: hand osteoarthritis, with thumb-base OA as the starting hypothesis
+
+*Updated 8 Dec: thumb-base OA is now named for WP3, with hand OA in general for the WP1 focus groups (see "Discussion 8 Dec" above).*
 
 - **Benefit is plausible and specific.**
   - In thumb-base OA, pain increases with gripping and pinching ([[Gangopadhyay2025]]; BSSH guideline). A device that holds an object against the index fingertip takes over exactly the thumb–index pinch that hurts.
@@ -248,7 +333,10 @@ A supernumerary finger here means an extra digit mounted on the hand or wrist, s
 - **For the fingertip device:**
   - *Positioning comes for free.* The host finger brings the gripper to the object with its natural dexterity. The device only grips and releases, one degree of freedom. A supernumerary finger needs its own degrees of freedom, or repositioning of the whole hand, which makes control harder. That matters for older users ([[Clode2024]]).
   - *Touch feedback.* The object is clamped against the user's own fingertip pulp, so the grasp is felt directly (as argued in the SRL report). The Third Thumb relies on vision or added haptic feedback.
-  - *The clamping force stays within one bone.* With a Third Thumb, the user's fingers pinch against the robotic thumb, so the grip force crosses the finger joints. With the fingertip gripper it closes within the distal phalanx. Probably the strongest argument for OA, but unmeasured.
+  - *The clamping force stays within one bone.* With a Third Thumb, the user's fingers pinch against the robotic thumb, so the grip force crosses the finger joints. With the fingertip gripper it closes within the distal phalanx. Unmeasured.
+    - **Correction (8 Dec):** this is *not* the strongest argument for thumb-base OA. A supernumerary thumb takes over the thumb's share of the pinch just as well, so both devices spare the thumb base equally. The difference concerns only the host finger's joints (the opposing finger still carries the pinch force with a Third Thumb, but not with the fingertip gripper). It matters when the finger has OA too, i.e. for the WP1 decision rule. It does not hold against a supernumerary finger with its own gripper (e.g. Lemon's two-pad gripper), which loads no finger at all.
+  - *The thumb stays involved (vs natural pinch; added 8 Dec).* The gripper takes over holding, but the thumb can still guide the object with less force. This offloads the thumb base without taking the thumb out of the task, which also speaks to the disuse risk (joint protection means avoiding high loads, not movement). Unmeasured: guidance forces are plausibly much smaller than pinch forces.
+  - *Finer manipulation than a bare-finger pinch (vs natural pinch; added 8 Dec).* Objects too small to pinch, or holding one object while the hand works on another. Matches the fine-manipulation difficulty in hand OA ([[Zhang2002]]). In the background as a potential, tested in WP2. Caveat: in the SRL study, participants found the gripper "only somewhat helpful" and thought they would have done better with their own fingers; tweezers are a cheap competitor.
   - *It works where small objects are handled*, where people with hand OA struggle ([[Zhang2002]]).
   - *Small, light and discreet.* This plausibly helps acceptance in daily life. **No source.**
   - *Novelty:* supernumerary fingers are an established research line (Siena, the Third Thumb); finger-level augmentation is not. It complements the lab's work rather than repeating it.
@@ -322,7 +410,7 @@ Reservations: many people with thumb-base OA also have OA in the index finger, s
    - [[Clode2024]]: age costs in older adults.
    - [[MolinaSanchez2026]]: skill generalisation with the Third Thumb.
    - [[Guemes2025]] (Güemes, Costa & Makin): guidelines for end-user involvement (PPIE, co-design) in neurotechnology. **Cite this for the co-design approach.** It is Tamar's own paper and anchors "co-design is new to me but supported by the lab".
-   - **Possible overlap within the lab:** Tamar said Olivier has started working on a "patient thumb". If that is a Third Thumb for people with arthritis, it overlaps directly with this target group. It would then be a collaboration (e.g. the WP2 comparison) rather than competition. Ask Tamar.
+   - **Possible overlap within the lab** (8 Dec: not relevant for the proposal; interview only): Tamar said Olivier has started working on a "patient thumb". If that is a Third Thumb for people with arthritis, it overlaps directly with this target group. It would then be a collaboration (e.g. the WP2 comparison) rather than competition. Ask Tamar.
    - People to talk to if invited (from the meeting): Dani Clode, Ariel, Olivier (patient thumb), Payton (automated thumb). The surnames v2 gave for Olivier and Payton are unverified; do not use them in writing.
 
 ---
@@ -385,13 +473,16 @@ Not citable as academic sources (for information only):
 - [ ] Check the DOIs of Adams 2021 and Gangopadhyay 2025 when adding them to Zotero.
 - [ ] Decide how to answer the DIP question. The current nail mount already avoids pressure on the joint. What remains is the load through the joint (DIP-spared host finger, limits on object weight, or the force-loop argument, which needs measuring first) and the cable route.
 - [ ] Find a source on mucous cysts in DIP OA and where they occur, before relying on that point.
-- [ ] Ask Tamar which patients Olivier's "patient thumb" targets, and whether a Third Thumb comparison in WP2 is welcome or too much scope.
+- [ ] ~~Ask Tamar which patients Olivier's "patient thumb" targets~~ (dropped 8 Dec: overlap not relevant for the proposal). Still open: whether a Third Thumb comparison in WP2 is welcome or too much scope.
 - [ ] Read the abstract of *EgoThumb* (vision-driven supernumerary robotic thumb for grasp and holding assistance; arXiv 2610.37582) and check its target group.
 - [ ] Find sources for the splint argument: how splints are meant to work (check whether the BSSH guideline states it), that they restrict function, and adherence.
 - [ ] Decide whether the splint mount is named in the proposal as a WP1 alternative.
 - [ ] Decide whether acceptability of a powered device gets a sentence in the proposal (WP1 focus groups) or stays for the interview.
-- [ ] Ask Tamar whether Ariel plans work with arthritis patients, and which recruitment route the lab would use (CBU panel vs NHS).
-- [ ] Decide whether "thumb-base OA" is named in the proposal or left to co-design.
+- [ ] ~~Ask Tamar whether Ariel plans work with arthritis patients~~ (dropped 8 Dec). Still open: which recruitment route the lab would use (CBU panel vs NHS), and whether community recruitment stays under university ethics.
+- [x] Decide whether "thumb-base OA" is named in the proposal or left to co-design (8 Dec: named for WP3; hand OA in general for WP1 focus groups).
+- [ ] Find out how thumb-base OA can be screened without X-rays, and find a source.
+- [ ] Read the CAS-HA subsets paper (PMC3819994) for the prevalence of thumb-base OA without finger involvement.
+- [ ] Check the sources listed under "Discussion 8 Dec" before adding them to Zotero.
 - [ ] Find a source that exercise is part of first-line care for hand OA (e.g. the EULAR recommendations).
 - [ ] Check in Kieliba et al. 2021 whether, and how far, the changes to the hand representation reverted at follow-up.
 - [ ] Ask Tamar how the lab's ethics applications handled reversibility, and whether a patient study would fall under MHRA rules for medical devices.

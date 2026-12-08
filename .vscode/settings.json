@@ -1,0 +1,39 @@
+{
+  // Tinymist reads tinymist.lock to find the main file (thesis.typ) that each chapter belongs to
+  "tinymist.projectResolution": "lockDatabase",
+
+  // Name of the exported PDF required for submission (Tinymist adds .pdf); $root is the workspace folder
+  "tinymist.outputPath": "$root/Abschlussarbeit_O458072",
+
+  // Color theme for this workspace only; overrides the user theme while this folder is open
+  "workbench.colorTheme": "Visual Studio Light",
+
+  // Everything in this block only applies to .typ files
+  "[typst]": {
+    // Soft-wrap at the window edge or wordWrapColumn, whichever comes first (no real line breaks inserted)
+    "editor.wordWrap": "bounded",
+    // Maximum visible line length in characters when wrapping
+    "editor.wordWrapColumn": 90,
+    // Font preference list; the first installed font is used
+    "editor.fontFamily": "iA Writer Quattro S, Georgia, serif",
+    // Text size in pixels (default 14)
+    "editor.fontSize": 16,
+    // Line spacing; values below 8 are a multiplier of the font size
+    "editor.lineHeight": 1.7,
+    // Show line numbers in the left margin
+    "editor.lineNumbers": "on",
+    // Hide the code overview strip on the right
+    "editor.minimap.enabled": false,
+    // Never show dots for spaces, not even in a selection
+    "editor.renderWhitespace": "none",
+    // Hide the vertical indentation guide lines
+    "editor.guides.indentation": false,
+    // No autocomplete popup while typing; Ctrl+Space still opens it manually
+    "editor.quickSuggestions": { "other": false, "comments": false, "strings": false }
+  },
+
+  // In Zen mode (Ctrl+K Z), put the editor in a centered column
+  "zenMode.centerLayout": true,
+  // In Zen mode, hide line numbers
+  "zenMode.hideLineNumbers": true
+}

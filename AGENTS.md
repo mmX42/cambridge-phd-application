@@ -65,9 +65,11 @@ Both are read-only. Never edit, rename or delete anything in them.
     - Never invent a citation, author, claim or paper. If a claim needs a source and none is available, tell me.
     - Cite with `@citationKey` in Typst and with `[[citationKey]]` in Markdown notes.
 - **Page limit:** The proposal is limited to 2 pages including references. Check the page count after each larger change to the text (compile with the Typst CLI if it is installed, otherwise ask me).
-- **Page setup:** A4, 11 pt body text, 2 cm margins (my choice; the department prescribes none). Do not shrink font size, margins or spacing to gain space. Cut text instead.
+- **Page setup:** Preliminarily we set this to A4, 11 pt body text, 2 cm margins (my choice; the department prescribes none).
 - **Version control:** Never commit. I do version control myself.
 - **Spelling:** Use British English throughout.
+- **Outline:** `notes/ideas/srl-outline.md` plans the content and structure of the proposal: what goes where, and why. It is not draft text.
+- **Proposal file:** Only write in the `.typ` files if I explicitly ask you to.
 
 ## Tools
 - I want to use Typst to write the actual report as I am most familiar with it
