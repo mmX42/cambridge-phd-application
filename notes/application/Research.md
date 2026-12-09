@@ -18,6 +18,11 @@ You are also given an approximate number of words within the character limit for
 
 If you paste from an external source, the characters used may differ between the platforms. Character returns count as two characters in the Applicant Portal.
 ## Text
+Symptomatic hand osteoarthritis (OA) frequently impairs fine manipulation, such as writing or handling small objects. Its most common site is the thumb base, which pinching loads heavily, and no treatment modifies the course of the disease. Supernumerary robotic fingers, such as the Plasticity Lab's Third Thumb, add an independent effector rather than moving affected joints, yet augmentation at the level of individual fingers remains underexplored.
+
+This project will develop a finger-mounted robotic effector that holds small objects so that the thumb only has to guide rather than pinch, reducing strain on painful joints. It builds on soft, tendon-actuated fingertip grippers I have previously developed and piloted. In WP1, co-design with people with hand OA and clinicians, rapid prototyping and pilot studies will converge on a single design within an open design space (effector type, mounting site, control). In WP2, ~30 healthy adults will compare the device against the bare hand, assessing task performance, thumb pinch forces, cost to the host finger, cognitive load, agency and embodiment. In WP3, ~15-20 adults with thumb-base OA will use the revised device at home for two weeks; lab sessions, standardised hand pain and function ratings, diaries and interviews will evaluate its usefulness and inform a final design revision.
+
+The project will extend supernumerary robotics to individual fingers and establish it as a new assistive direction for hand OA.
 # Name of proposed supervisor(s)(optional, if you wish to work under a particular supervisor, state that person's name)
 Tamar Makin
 # Research experience(optional, describe any research experience you may have, approximately 250 words, max 1500 characters)

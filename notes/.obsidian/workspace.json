@@ -92,7 +92,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -259,8 +259,11 @@
       "bases:Create new base": false
     }
   },
-  "active": "e9f66257a015e650",
+  "active": "ffe1d727a416b418",
   "lastOpenFiles": [
+    "application/Research.md",
+    "application/Other Information.md",
+    "ideas/srl-outline.md",
     "ideas/srl-outline.md.tmp.29628.2c735f6ecda9",
     "ideas/srl-outline.md.tmp.29628.7df2965d5bbc",
     "ideas/srl-outline.md.tmp.29628.09f75f8f1369",
@@ -271,11 +274,7 @@
     "ideas/srl-outline.md.tmp.20668.1c06bec19594",
     "target-groups-v3.md.tmp.20668.64423405e05e",
     "target-groups-v3.md.tmp.20668.b50fe6c86190",
-    "application/Other Information.md",
-    "application/Research.md",
     "application/Widening Participation Questionnaire.md",
-    "ideas/srl-outline.md",
-    "application",
     "literature/Radziun2026.md",
     "literature/Lemon2019.md",
     "target-groups-v3.md",
